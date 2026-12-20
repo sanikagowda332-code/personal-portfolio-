@@ -2793,3 +2793,5 @@ footer {
     font-size: 85px;
     display: block;
 }
+html.dark { filter: invert(1) hue-rotate(180deg); background: #fff; }
+html.dark img { filter: invert(1) hue-rotate(180deg); }
